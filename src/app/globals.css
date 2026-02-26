@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Courier+Prime:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+    font-size: 18px;
+  }
+
+  body {
+    @apply bg-void-950 text-elder-100 font-body;
+    background-image: radial-gradient(ellipse at top, #1a1a2e 0%, #05050a 70%);
+    min-height: 100dvh;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-void-900;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-void-600 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-elder-700;
+  }
+}
+
+@layer components {
+  /* ── Buttons ──────────────────────────────────────────────── */
+  .btn-primary {
+    @apply px-4 py-2 rounded border border-elder-600 bg-elder-900/30
+           text-elder-200 font-cthulhu text-sm tracking-wider
+           hover:bg-elder-700/40 hover:text-elder-100 hover:border-elder-400
+           active:scale-95 transition-all;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 rounded border border-void-500 bg-void-700
+           text-elder-400 font-cthulhu text-sm tracking-wider
+           hover:bg-void-600 hover:text-elder-300 hover:border-void-400
+           active:scale-95 transition-all;
+  }
+
+  .btn-danger {
+    @apply px-4 py-2 rounded border border-blood-700 bg-blood-900/30
+           text-blood-300 font-cthulhu text-sm tracking-wider
+           hover:bg-blood-700/40 hover:text-blood-100
+           active:scale-95 transition-all;
+  }
+
+  .btn-xs {
+    @apply px-2 py-1 rounded border text-xs font-cthulhu tracking-wider
+           transition-all active:scale-95;
+  }
+
+  /* ── Form elements ────────────────────────────────────────── */
+  .form-label {
+    @apply block text-xs text-elder-500 uppercase tracking-widest mb-1;
+  }
+
+  .form-input {
+    @apply w-full bg-void-900 border border-void-500 rounded px-3 py-2
+           text-elder-200 text-sm font-body
+           placeholder:text-elder-600
+           focus:outline-none focus:border-elder-500 focus:ring-1 focus:ring-elder-500/30
+           transition-colors;
+  }
+
+  .form-input-sm {
+    @apply bg-void-900 border border-void-500 rounded px-2 py-1
+           text-elder-200 text-sm font-mono text-center
+           focus:outline-none focus:border-elder-500
+           transition-colors;
+  }
+
+  /* ── Section container ────────────────────────────────────── */
+  .panel {
+    @apply bg-void-800/60 border border-void-600 rounded-xl p-4 backdrop-blur-sm;
+  }
+
+  .panel-title {
+    @apply font-cthulhu text-elder-400 text-xs uppercase tracking-widest mb-3
+           pb-2 border-b border-void-600;
+  }
+
+  /* ── Divider ──────────────────────────────────────────────── */
+  .section-divider {
+    @apply border-t border-void-700 my-4;
+  }
+}

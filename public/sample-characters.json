@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Edward Mackintosh",
+    "dexterity": 60,
+    "weapon": {
+      "type": "Firearm",
+      "name": ".38 Revolver",
+      "totalBullets": 6,
+      "spentBullets": 0,
+      "shotsPerTurn": 3
+    },
+    "hitPoints": 12
+  },
+  {
+    "name": "Clara Whitmore",
+    "dexterity": 75,
+    "weapon": {
+      "type": "Firearm",
+      "name": ".22 Derringer",
+      "totalBullets": 2,
+      "spentBullets": 0,
+      "shotsPerTurn": 2
+    },
+    "hitPoints": 9
+  },
+  {
+    "name": "Prof. Harrington",
+    "dexterity": 40,
+    "weapon": {
+      "type": "Melee",
+      "name": "Bastón de paseo"
+    },
+    "hitPoints": 11
+  }
+]
